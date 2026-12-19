@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REST Countries</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <div>
+        <h1>Find Country</h1>
+        <p>Search by country name, native name or capital.</p>
+      </div>
+
+      <div class="search">
+        <input
+          class="searchBar"
+          id="searchInput"
+          type="text"
+          placeholder="Try Bangladesh, Japan, China"
+        />
+        <button id="Btn" class="searchBtn" type="button" aria-label="Search">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="card">
+        <div class="head">
+          <img
+            id="flag"
+            src="https://flags.restcountries.com/v5/w640/bd.png"
+            alt=""
+          />
+          <div>
+            <h1 id="title" class="name">Bangladesh</h1>
+            <p id="nName" class="nativeName">বাংলাদেশ</p>
+          </div>
+        </div>
+
+        <p class="desc">
+          Bangladesh is a South Asian republic on the Bay of Bengal, on the
+          Ganges and Brahmaputra delta.
+        </p>
+
+        <div class="grid">
+          <div class="item">
+            <p>Capital</p>
+            <h4 id="capital">Dhaka</h4>
+          </div>
+          <div class="item">
+            <p>Region</p>
+            <h4 id="region">Asia</h4>
+          </div>
+          <div class="item">
+            <p>Subregion</p>
+            <h4 id="subregion">South Asia</h4>
+          </div>
+          <div class="item">
+            <p>Continent</p>
+            <h4 id="continent">Asia</h4>
+          </div>
+          <div class="item">
+            <p>Population</p>
+            <h4 id="population">16000000</h4>
+          </div>
+          <div class="item">
+            <p>Area</p>
+            <h4 id="area">1480000</h4>
+          </div>
+          <div class="item">
+            <p>Language</p>
+            <h4 id="language">Bangla</h4>
+          </div>
+          <div class="item">
+            <p>Currencies</p>
+            <h4 id="currency">Bangladeshi taka (৳)</h4>
+          </div>
+          <div class="item">
+            <p>Government Type</p>
+            <h4 id="govtType">Pairlament</h4>
+          </div>
+          <div class="item">
+            <p>Time Zones</p>
+            <h4 id="timeZone">UTC 6:00</h4>
+          </div>
+          <div class="item">
+            <p>Calling Code</p>
+            <h4 id="callingCode">880</h4>
+          </div>
+        </div>
+
+        <div class="links">
+          <a class="link" href=""><b>Wikipedia</b></a>
+          <a class="link" href=""><b>Goolge Maps</b></a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
