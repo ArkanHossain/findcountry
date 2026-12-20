@@ -34,6 +34,9 @@ function updateUI(data) {
   const nName = Object.values(data.names.native)[0].common;
   document.getElementById("nName").innerText = nName;
 
+  const desc = data.descriptions.short;
+  document.getElementById("desc").innerText = desc;
+
   const capital = data.capitals[0].name;
   document.getElementById("capital").innerText = capital;
 
@@ -67,6 +70,12 @@ function updateUI(data) {
 
   const callingCode = data.calling_codes[0];
   document.getElementById("callingCode").innerText = `+${callingCode}`;
+
+  const wiki = data.links.wikipedia;
+  document.getElementById("wiki").href = wiki;
+
+  const map = data.links.google_maps;
+  document.getElementById("map").href = map;
 }
 
 getREST();

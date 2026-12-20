@@ -93,7 +93,7 @@ input {
   overflow-wrap: anywhere;
 }
 
-.desc {
+#desc {
   border-bottom: solid #e2e9f3 1px;
 
   padding: 18px 24px;
@@ -217,7 +217,7 @@ input {
     font-size: 1.3rem;
   }
 
-  .desc {
+  #desc {
     padding: 14px 18px;
   }
 
@@ -281,7 +281,7 @@ input {
     font-size: 1.15rem;
   }
 
-  .desc {
+  #desc {
     padding: 12px 14px;
   }
 
